@@ -1,0 +1,31 @@
+name: CalorieTrack
+options:
+  bundleIdPrefix: com.nickpabon
+configs:
+  Debug: debug
+  Release: release
+targets:
+  CalorieTrack:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: CalorieTrack
+    info:
+      properties:
+        CFBundleDisplayName: CalorieTrack
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSCameraUsageDescription: "CalorieTrack usa la cámara para fotografiar tus comidas y estimar sus calorías con IA."
+        NSPhotoLibraryUsageDescription: "CalorieTrack necesita acceso a tus fotos para analizar comidas que ya fotografiaste."
+        ITSAppUsesNonExemptEncryption: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nickpabon.calorietrack
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
