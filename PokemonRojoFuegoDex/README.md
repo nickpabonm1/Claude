@@ -3,16 +3,36 @@
 App nativa de iPhone (SwiftUI) con la Pokédex de Pokémon Rojo Fuego: los 151 de Kanto más los
 del Archipiélago Sétima, con sus zonas de aparición, probabilidades y cómo conseguir a cada uno.
 
-- **Pokédex**: cuadrícula con sprite, número, tipo y ruta principal; buscador por nombre, número,
-  ruta o zona.
-- **Detalle**: mejor zona de encuentro (la de mayor probabilidad), listado completo de encuentros
-  con porcentaje y odds, notas de captura, y botón para marcarlo como capturado.
-- **Rutas**: navega por zona y ve qué Pokémon aparecen ahí y con qué probabilidad.
-- **Capturados**: tu progreso, guardado localmente en `UserDefaults`.
+- **Pokédex**: los 151 de Kanto más los 62 extra de las Islas Sete (213 en total). Cuadrícula con
+  sprite, número, tipos y el mejor sitio donde buscarlo; buscador por nombre, número, tipo, ruta o
+  zona; filtros por tipo y por "salvajes" / "me faltan".
+- **Detalle**: cómo conseguirlo (salvaje, regalo, casino, intercambio con PNJ, evolución, errante,
+  evento o exclusivo de Verde Hoja), la evolución que lo produce, el mejor sitio para buscarlo y
+  **todos** sus encuentros agrupados por método (hierba, surf, Golpe Roca, caña vieja/buena/super)
+  con nivel y probabilidad exacta.
+- **Rutas**: las 82 zonas del juego separadas en Kanto e Islas Sete; cada una lista lo que aparece
+  ahí ordenado por probabilidad y agrupado por método, con el nombre oficial en inglés debajo para
+  cruzarlo con cualquier guía.
+- **Capturados**: progreso sobre los 205 que se pueden conseguir jugando (los de evento y los
+  exclusivos de Verde Hoja no cuentan), guardado en `UserDefaults`.
 
-Los datos salen de `PokemonRojoFuegoDex/pokemon_data.json` (171 entradas) y los sprites se cargan
-bajo demanda desde el repositorio público de sprites de PokeAPI, así que la primera carga de cada
-imagen necesita internet.
+## Los datos
+
+`PokemonRojoFuegoDex/pokemon_data.json` se genera con `Tools/build_pokemon_data.py` a partir de
+los CSV públicos de [PokeAPI](https://github.com/PokeAPI/pokeapi), que traen cada slot de
+encuentro de Rojo Fuego con su rareza, método y rango de niveles. Las probabilidades son las del
+juego (se suman los slots que repiten especie en la misma zona), no estimaciones. Para
+regenerarlo:
+
+```bash
+python3 Tools/build_pokemon_data.py
+```
+
+Las zonas se muestran traducidas al español y con el nombre oficial en inglés al lado; en las
+Islas Sete la traducción es propia, así que el nombre en inglés es la referencia fiable.
+
+Los sprites se cargan bajo demanda desde el repositorio público de sprites de PokeAPI, así que la
+primera carga de cada imagen necesita internet.
 
 ## Compilar / generar el .ipa
 
