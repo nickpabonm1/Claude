@@ -1,0 +1,58 @@
+name: Build IPA
+
+on:
+  push:
+    branches: ["**"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build unsigned IPA
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Archive (unsigned)
+        run: |
+          set -euo pipefail
+          xcodebuild archive \
+            -project CalorieTrack.xcodeproj \
+            -scheme CalorieTrack \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$PWD/build/CalorieTrack.xcarchive" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGN_ENTITLEMENTS="" \
+            DEVELOPMENT_TEAM=""
+
+      - name: Package .ipa
+        run: |
+          set -euo pipefail
+          APP="build/CalorieTrack.xcarchive/Products/Applications/CalorieTrack.app"
+          test -d "$APP" || { echo "No se encontró $APP"; ls -R build/CalorieTrack.xcarchive/Products || true; exit 1; }
+          rm -rf build/Payload build/CalorieTrack-unsigned.ipa
+          mkdir -p build/Payload
+          cp -R "$APP" build/Payload/
+          (cd build && zip -qry CalorieTrack-unsigned.ipa Payload)
+          ls -lh build/CalorieTrack-unsigned.ipa
+
+      - name: Upload .ipa
+        uses: actions/upload-artifact@v4
+        with:
+          name: CalorieTrack-unsigned-ipa
+          path: build/CalorieTrack-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 30

@@ -42,6 +42,45 @@ probar aquí**. Para compilarlo necesitas:
   fotos. Se configura dentro de la app, en Ajustes → "Análisis de fotos con IA". Sin clave, el
   resto de la app (registro manual, ayuno, progreso) funciona igual.
 
+## Cómo obtener el .ipa
+
+### Opción A — GitHub Actions (sin Mac)
+
+Cada push a este repo dispara el workflow `.github/workflows/build-ipa.yml`, que corre en un
+runner de macOS, genera el proyecto con XcodeGen, compila en Release y sube el resultado como
+artefacto **`CalorieTrack-unsigned-ipa`**. Descárgalo desde la pestaña *Actions* → la ejecución
+más reciente → *Artifacts*. También se puede lanzar a mano con *Run workflow*
+(`workflow_dispatch`).
+
+Ese `.ipa` va **sin firmar**: iOS no lo instala tal cual. Para ponerlo en un iPhone hay que
+firmarlo con tu propia cuenta de Apple usando una herramienta de sideloading
+([Sideloadly](https://sideloadly.io), [AltStore](https://altstore.io) o `ios-deploy`), que lo
+re-firma en el momento de instalar. Con una cuenta gratuita la app caduca a los 7 días y hay que
+volver a instalarla.
+
+### Opción B — en tu Mac
+
+```bash
+brew install xcodegen
+
+# .ipa sin firmar -> build/CalorieTrack-unsigned.ipa
+./Scripts/build-ipa.sh
+
+# .ipa firmado con tu Team ID de Apple Developer -> build/export/CalorieTrack.ipa
+./Scripts/build-ipa.sh --signed ABCDE12345
+./Scripts/build-ipa.sh --signed ABCDE12345 --method ad-hoc   # o app-store, enterprise
+```
+
+El Team ID sale de https://developer.apple.com/account → *Membership*. La variante firmada usa
+provisioning automático (`-allowProvisioningUpdates`), así que Xcode debe tener tu Apple ID en
+*Settings → Accounts*.
+
+### Nota importante
+
+Generar un `.ipa` **requiere macOS**: el SDK de iOS y la cadena de compilación de Apple solo
+existen ahí, y no se pueden ejecutar en Linux. Por eso el `.ipa` sale del runner de macOS de
+Actions o de tu propia Mac, no de este entorno.
+
 ## Estructura del proyecto
 
 ```
