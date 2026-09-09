@@ -56,6 +56,10 @@ app: **`CalorieTrack-unsigned-ipa`** y **`PokemonRojoFuegoDex-unsigned-ipa`**. D
 la pestaña *Actions* → la ejecución más reciente → *Artifacts*. También se puede lanzar a mano
 con *Run workflow* (`workflow_dispatch`).
 
+Además, el job `release` del mismo workflow publica ambos `.ipa` en el release
+[`ipa-latest`](https://github.com/nickpabonm1/Claude/releases/tag/ipa-latest), con link de
+descarga directo (el repo es público, así que ese link es público).
+
 Ese `.ipa` va **sin firmar**: iOS no lo instala tal cual. Para ponerlo en un iPhone hay que
 firmarlo con tu propia cuenta de Apple usando una herramienta de sideloading
 ([Sideloadly](https://sideloadly.io), [AltStore](https://altstore.io) o `ios-deploy`), que lo

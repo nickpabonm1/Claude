@@ -69,3 +69,64 @@ jobs:
           path: ${{ matrix.dir }}/build/${{ matrix.app }}-unsigned.ipa
           if-no-files-found: error
           retention-days: 30
+
+  release:
+    name: Publicar .ipa en Releases
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download built .ipa files
+        uses: actions/download-artifact@v4
+        with:
+          path: dist
+
+      - name: Collect .ipa files
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          find dist -name '*.ipa' -exec cp {} out/ \;
+          ls -lh out
+
+      - name: Create or update release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ipa-latest
+        run: |
+          set -euo pipefail
+          cat > notes.md <<'NOTES'
+          Builds automáticos de las dos apps de este repo, generados por el workflow `Build IPA`
+          en un runner de macOS.
+
+          - `CalorieTrack-unsigned.ipa` — control de calorías con análisis de fotos por IA.
+          - `PokemonRojoFuegoDex-unsigned.ipa` — Pokédex de Pokémon Rojo Fuego.
+
+          ## Importante: van SIN FIRMAR
+
+          iOS no instala un `.ipa` sin firma. Para ponerlos en un iPhone hay que re-firmarlos con
+          tu propia cuenta de Apple usando una herramienta de sideloading
+          ([Sideloadly](https://sideloadly.io) o [AltStore](https://altstore.io)), que firma en el
+          momento de instalar. Con una cuenta gratuita la app caduca a los 7 días.
+
+          Si tienes cuenta de Apple Developer y una Mac, es mejor generar un `.ipa` ya firmado:
+
+          ```bash
+          ./Scripts/build-ipa.sh --signed TU_TEAM_ID
+          ./Scripts/build-ipa.sh --app PokemonRojoFuegoDex --signed TU_TEAM_ID
+          ```
+          NOTES
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" \
+              --title "Últimos .ipa (sin firmar)" \
+              --notes-file notes.md \
+              --target "$GITHUB_SHA"
+          else
+            gh release edit "$TAG" --notes-file notes.md
+          fi
+          gh release upload "$TAG" out/*.ipa --clobber
+          gh release view "$TAG" --json assets --jq '.assets[] | "\(.name)  \(.size) bytes  \(.url)"'
