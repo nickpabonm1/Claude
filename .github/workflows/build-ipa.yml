@@ -7,8 +7,21 @@ on:
 
 jobs:
   build:
-    name: Build unsigned IPA
+    name: ${{ matrix.app }} (unsigned .ipa)
     runs-on: macos-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - app: CalorieTrack
+            dir: .
+          - app: PokemonRojoFuegoDex
+            dir: PokemonRojoFuegoDex
+
+    defaults:
+      run:
+        working-directory: ${{ matrix.dir }}
 
     steps:
       - name: Checkout
@@ -27,11 +40,11 @@ jobs:
         run: |
           set -euo pipefail
           xcodebuild archive \
-            -project CalorieTrack.xcodeproj \
-            -scheme CalorieTrack \
+            -project "${{ matrix.app }}.xcodeproj" \
+            -scheme "${{ matrix.app }}" \
             -configuration Release \
             -destination 'generic/platform=iOS' \
-            -archivePath "$PWD/build/CalorieTrack.xcarchive" \
+            -archivePath "$PWD/build/${{ matrix.app }}.xcarchive" \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
@@ -41,18 +54,18 @@ jobs:
       - name: Package .ipa
         run: |
           set -euo pipefail
-          APP="build/CalorieTrack.xcarchive/Products/Applications/CalorieTrack.app"
-          test -d "$APP" || { echo "No se encontró $APP"; ls -R build/CalorieTrack.xcarchive/Products || true; exit 1; }
-          rm -rf build/Payload build/CalorieTrack-unsigned.ipa
+          APP="build/${{ matrix.app }}.xcarchive/Products/Applications/${{ matrix.app }}.app"
+          test -d "$APP" || { echo "No se encontró $APP"; ls -R "build/${{ matrix.app }}.xcarchive/Products" || true; exit 1; }
+          rm -rf build/Payload "build/${{ matrix.app }}-unsigned.ipa"
           mkdir -p build/Payload
           cp -R "$APP" build/Payload/
-          (cd build && zip -qry CalorieTrack-unsigned.ipa Payload)
-          ls -lh build/CalorieTrack-unsigned.ipa
+          (cd build && zip -qry "${{ matrix.app }}-unsigned.ipa" Payload)
+          ls -lh "build/${{ matrix.app }}-unsigned.ipa"
 
       - name: Upload .ipa
         uses: actions/upload-artifact@v4
         with:
-          name: CalorieTrack-unsigned-ipa
-          path: build/CalorieTrack-unsigned.ipa
+          name: ${{ matrix.app }}-unsigned-ipa
+          path: ${{ matrix.dir }}/build/${{ matrix.app }}-unsigned.ipa
           if-no-files-found: error
           retention-days: 30

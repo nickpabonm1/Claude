@@ -12,6 +12,7 @@ targets:
     sources:
       - path: CalorieTrack
     info:
+      path: CalorieTrack/Info.plist
       properties:
         CFBundleDisplayName: CalorieTrack
         UILaunchScreen: {}

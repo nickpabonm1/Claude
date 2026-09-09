@@ -1,5 +1,9 @@
 # CalorieTrack
 
+> Este repo contiene dos apps de iPhone: **CalorieTrack** (abajo) y
+> **[Rojo Fuego Dex](PokemonRojoFuegoDex/README.md)**, una Pokédex de Pokémon Rojo Fuego.
+> Ambas se compilan con el mismo pipeline (ver "Cómo obtener el .ipa").
+
 App nativa de iPhone (SwiftUI + SwiftData) para control de calorías diario. Analiza tu edad,
 peso, altura y cuánto quieres bajar (o subir) de peso para calcular tu meta calórica diaria,
 te deja fotografiar tus comidas para que la IA estime las calorías, y trackea ayuno intermitente
@@ -47,10 +51,10 @@ probar aquí**. Para compilarlo necesitas:
 ### Opción A — GitHub Actions (sin Mac)
 
 Cada push a este repo dispara el workflow `.github/workflows/build-ipa.yml`, que corre en un
-runner de macOS, genera el proyecto con XcodeGen, compila en Release y sube el resultado como
-artefacto **`CalorieTrack-unsigned-ipa`**. Descárgalo desde la pestaña *Actions* → la ejecución
-más reciente → *Artifacts*. También se puede lanzar a mano con *Run workflow*
-(`workflow_dispatch`).
+runner de macOS, genera los proyectos con XcodeGen, compila en Release y sube un artefacto por
+app: **`CalorieTrack-unsigned-ipa`** y **`PokemonRojoFuegoDex-unsigned-ipa`**. Descárgalos desde
+la pestaña *Actions* → la ejecución más reciente → *Artifacts*. También se puede lanzar a mano
+con *Run workflow* (`workflow_dispatch`).
 
 Ese `.ipa` va **sin firmar**: iOS no lo instala tal cual. Para ponerlo en un iPhone hay que
 firmarlo con tu propia cuenta de Apple usando una herramienta de sideloading
@@ -65,6 +69,9 @@ brew install xcodegen
 
 # .ipa sin firmar -> build/CalorieTrack-unsigned.ipa
 ./Scripts/build-ipa.sh
+
+# la otra app -> PokemonRojoFuegoDex/build/PokemonRojoFuegoDex-unsigned.ipa
+./Scripts/build-ipa.sh --app PokemonRojoFuegoDex
 
 # .ipa firmado con tu Team ID de Apple Developer -> build/export/CalorieTrack.ipa
 ./Scripts/build-ipa.sh --signed ABCDE12345

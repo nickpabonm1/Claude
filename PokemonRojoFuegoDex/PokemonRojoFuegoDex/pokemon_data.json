@@ -1,0 +1,4341 @@
+[
+  {
+    "id": 1,
+    "name": "Bulbasaur",
+    "type": "Planta / Veneno",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Inicial de Oak. Si eliges otro inicial, necesitas intercambio.",
+    "special": "Inicial de Oak. Si eliges otro inicial, necesitas intercambio.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+    "encounters": []
+  },
+  {
+    "id": 2,
+    "name": "Ivysaur",
+    "type": "Planta / Veneno",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Bulbasaur al Nv.16.",
+    "special": "Evoluciona Bulbasaur al Nv.16.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+    "encounters": []
+  },
+  {
+    "id": 3,
+    "name": "Venusaur",
+    "type": "Planta / Veneno",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Ivysaur al Nv.32.",
+    "special": "Evoluciona Ivysaur al Nv.32.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+    "encounters": []
+  },
+  {
+    "id": 4,
+    "name": "Charmander",
+    "type": "Fuego",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Inicial de Oak. Si eliges otro inicial, necesitas intercambio.",
+    "special": "Inicial de Oak. Si eliges otro inicial, necesitas intercambio.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+    "encounters": []
+  },
+  {
+    "id": 5,
+    "name": "Charmeleon",
+    "type": "Fuego",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Charmander al Nv.16.",
+    "special": "Evoluciona Charmander al Nv.16.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png",
+    "encounters": []
+  },
+  {
+    "id": 6,
+    "name": "Charizard",
+    "type": "Fuego / Volador",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Charmeleon al Nv.36.",
+    "special": "Evoluciona Charmeleon al Nv.36.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+    "encounters": []
+  },
+  {
+    "id": 7,
+    "name": "Squirtle",
+    "type": "Agua",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Inicial de Oak. Si eliges otro inicial, necesitas intercambio.",
+    "special": "Inicial de Oak. Si eliges otro inicial, necesitas intercambio.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+    "encounters": []
+  },
+  {
+    "id": 8,
+    "name": "Wartortle",
+    "type": "Agua",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Squirtle al Nv.16.",
+    "special": "Evoluciona Squirtle al Nv.16.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png",
+    "encounters": []
+  },
+  {
+    "id": 9,
+    "name": "Blastoise",
+    "type": "Agua",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Wartortle al Nv.36.",
+    "special": "Evoluciona Wartortle al Nv.36.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
+    "encounters": []
+  },
+  {
+    "id": 10,
+    "name": "Caterpie",
+    "type": "Bicho",
+    "mainRoute": "Ruta 2",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png",
+    "encounters": [
+      {
+        "zone": "Ruta 2",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 24",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 25",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Bosque Verde",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Pattern Bush • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Metapod",
+    "type": "Bicho",
+    "mainRoute": "Ruta 24",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png",
+    "encounters": [
+      {
+        "zone": "Ruta 24",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 25",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Bosque Verde",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Pattern Bush • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Butterfree",
+    "type": "Bicho / Volador",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Metapod al Nv.10.",
+    "special": "Evoluciona Metapod al Nv.10.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+    "encounters": []
+  },
+  {
+    "id": 13,
+    "name": "Weedle",
+    "type": "Bicho / Veneno",
+    "mainRoute": "Ruta 2",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/13.png",
+    "encounters": [
+      {
+        "zone": "Ruta 2",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 24",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 25",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Bosque Verde",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Pattern Bush • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Kakuna",
+    "type": "Bicho / Veneno",
+    "mainRoute": "Ruta 24",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/14.png",
+    "encounters": [
+      {
+        "zone": "Ruta 24",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 25",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Bosque Verde",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Pattern Bush • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Beedrill",
+    "type": "Bicho / Veneno",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Kakuna al Nv.10.",
+    "special": "Evoluciona Kakuna al Nv.10.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png",
+    "encounters": []
+  },
+  {
+    "id": 16,
+    "name": "Pidgey",
+    "type": "Normal / Volador",
+    "mainRoute": "Ruta 1",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png",
+    "encounters": [
+      {
+        "zone": "Ruta 1",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 2",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 3",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 5",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 6",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 7",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 8",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 12",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 13",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 14",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 15",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 24",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 25",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Bond Bridge • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Berry Forest • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Five Isle Meadow • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Pidgeotto",
+    "type": "Normal / Volador",
+    "mainRoute": "Ruta 13",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png",
+    "encounters": [
+      {
+        "zone": "Ruta 13",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 14",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 15",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Bond Bridge • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Berry Forest • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Five Isle Meadow • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Pidgeot",
+    "type": "Normal / Volador",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Pidgeotto al Nv.36.",
+    "special": "Evoluciona Pidgeotto al Nv.36.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png",
+    "encounters": []
+  },
+  {
+    "id": 19,
+    "name": "Rattata",
+    "type": "Normal",
+    "mainRoute": "Ruta 1",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/19.png",
+    "encounters": [
+      {
+        "zone": "Ruta 1",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 2",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 4",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 9",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 16",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 17",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 18",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 22",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Mansión Pokémon",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Raticate",
+    "type": "Normal",
+    "mainRoute": "Ruta 16",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png",
+    "encounters": [
+      {
+        "zone": "Ruta 16",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 17",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 18",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Mansión Pokémon",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Spearow",
+    "type": "Normal / Volador",
+    "mainRoute": "Ruta 3",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/21.png",
+    "encounters": [
+      {
+        "zone": "Ruta 3",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 4",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 9",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 10",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 11",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 16",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 17",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 18",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 22",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 23",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Treasure Beach • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Kindle Road • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Mt. Ember • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cape Brink • Isla Inta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Path • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruin Valley • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Canyon Entrance • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Fearow",
+    "type": "Normal / Volador",
+    "mainRoute": "Ruta 17",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png",
+    "encounters": [
+      {
+        "zone": "Ruta 17",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 18",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 23",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Treasure Beach • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Kindle Road • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Mt. Ember • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cape Brink • Isla Inta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Path • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruin Valley • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Canyon Entrance • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Sevault Canyon • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Ekans",
+    "type": "Veneno",
+    "mainRoute": "Ruta 4",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/23.png",
+    "encounters": [
+      {
+        "zone": "Ruta 4",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 8",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 9",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 10",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 11",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 23",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Arbok",
+    "type": "Veneno",
+    "mainRoute": "Ruta 23",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png",
+    "encounters": [
+      {
+        "zone": "Ruta 23",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Calle Victoria",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Pikachu",
+    "type": "Eléctrico",
+    "mainRoute": "Central Eléctrica",
+    "howToCatch": "Bájalo con ataques débiles y evita Veneno/Quemadura. Al inicio, 10–15 Poké Balls suelen ser suficiente preparación.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+    "encounters": [
+      {
+        "zone": "Bosque Verde",
+        "details": "Hierba • Nv.3–5",
+        "probability": "5%",
+        "odds": "≈ 1 de cada 20"
+      },
+      {
+        "zone": "Central Eléctrica",
+        "details": "Caminar • Nv.20–24",
+        "probability": "25%",
+        "odds": "≈ 1 de cada 4"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Raichu",
+    "type": "Eléctrico",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Usa Piedra Trueno sobre Pikachu.",
+    "special": "Usa Piedra Trueno sobre Pikachu.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png",
+    "encounters": []
+  },
+  {
+    "id": 27,
+    "name": "Sandshrew",
+    "type": "Tierra",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "No aparece salvaje en Rojo Fuego; es exclusivo de Verde Hoja. Requiere intercambio.",
+    "special": "No aparece salvaje en Rojo Fuego; es exclusivo de Verde Hoja. Requiere intercambio.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
+    "encounters": []
+  },
+  {
+    "id": 28,
+    "name": "Sandslash",
+    "type": "Tierra",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Exclusivo de Verde Hoja / evolución de Sandshrew; requiere intercambio.",
+    "special": "Exclusivo de Verde Hoja / evolución de Sandshrew; requiere intercambio.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/28.png",
+    "encounters": []
+  },
+  {
+    "id": 29,
+    "name": "Nidoran♀",
+    "type": "Veneno",
+    "mainRoute": "Ruta 3",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/29.png",
+    "encounters": [
+      {
+        "zone": "Ruta 3",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Nidorina",
+    "type": "Veneno",
+    "mainRoute": "Zona Safari",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/30.png",
+    "encounters": [
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Nidoqueen",
+    "type": "Veneno / Tierra",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Usa Piedra Lunar sobre Nidorina.",
+    "special": "Usa Piedra Lunar sobre Nidorina.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/31.png",
+    "encounters": []
+  },
+  {
+    "id": 32,
+    "name": "Nidoran♂",
+    "type": "Veneno",
+    "mainRoute": "Ruta 3",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png",
+    "encounters": [
+      {
+        "zone": "Ruta 3",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Nidorino",
+    "type": "Veneno",
+    "mainRoute": "Zona Safari",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/33.png",
+    "encounters": [
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Nidoking",
+    "type": "Veneno / Tierra",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Usa Piedra Lunar sobre Nidorino.",
+    "special": "Usa Piedra Lunar sobre Nidorino.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/34.png",
+    "encounters": []
+  },
+  {
+    "id": 35,
+    "name": "Clefairy",
+    "type": "Normal",
+    "mainRoute": "Monte Moon",
+    "howToCatch": "Busca específicamente en B2F de Monte Moon; allí la probabilidad es mucho mejor que en 1F.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
+    "encounters": [
+      {
+        "zone": "Monte Moon",
+        "details": "Caminar • B2F • Nv.10–12",
+        "probability": "6%",
+        "odds": "≈ 1 de cada 17"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Clefable",
+    "type": "Normal",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Usa Piedra Lunar sobre Clefairy.",
+    "special": "Usa Piedra Lunar sobre Clefairy.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png",
+    "encounters": []
+  },
+  {
+    "id": 37,
+    "name": "Vulpix",
+    "type": "Fuego",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "No aparece salvaje en Rojo Fuego; exclusivo de Verde Hoja. Requiere intercambio.",
+    "special": "No aparece salvaje en Rojo Fuego; exclusivo de Verde Hoja. Requiere intercambio.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png",
+    "encounters": []
+  },
+  {
+    "id": 38,
+    "name": "Ninetales",
+    "type": "Fuego",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Exclusivo de Verde Hoja / evolución de Vulpix.",
+    "special": "Exclusivo de Verde Hoja / evolución de Vulpix.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png",
+    "encounters": []
+  },
+  {
+    "id": 39,
+    "name": "Jigglypuff",
+    "type": "Normal",
+    "mainRoute": "Ruta 3",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
+    "encounters": [
+      {
+        "zone": "Ruta 3",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Wigglytuff",
+    "type": "Normal",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Usa Piedra Lunar sobre Jigglypuff.",
+    "special": "Usa Piedra Lunar sobre Jigglypuff.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png",
+    "encounters": []
+  },
+  {
+    "id": 41,
+    "name": "Zubat",
+    "type": "Veneno / Volador",
+    "mainRoute": "Monte Moon",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/41.png",
+    "encounters": [
+      {
+        "zone": "Monte Moon",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Túnel Roca",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Islas Espuma",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Calle Victoria",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Icefall Cave • Isla Quarta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Lost Cave • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Altering Cave • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Golbat",
+    "type": "Veneno / Volador",
+    "mainRoute": "Islas Espuma",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/42.png",
+    "encounters": [
+      {
+        "zone": "Islas Espuma",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Calle Victoria",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cueva Celeste",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Icefall Cave • Isla Quarta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Lost Cave • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Oddish",
+    "type": "Planta / Veneno",
+    "mainRoute": "Ruta 5",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png",
+    "encounters": [
+      {
+        "zone": "Ruta 5",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 6",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 7",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 12",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 13",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 14",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 15",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 24",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 25",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cape Brink • Isla Inta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Bond Bridge • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Berry Forest • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Path • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Gloom",
+    "type": "Planta / Veneno",
+    "mainRoute": "Ruta 12",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png",
+    "encounters": [
+      {
+        "zone": "Ruta 12",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 13",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 14",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 15",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cape Brink • Isla Inta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Bond Bridge • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Berry Forest • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Path • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Vileplume",
+    "type": "Planta / Veneno",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Usa Piedra Hoja sobre Gloom.",
+    "special": "Usa Piedra Hoja sobre Gloom.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png",
+    "encounters": []
+  },
+  {
+    "id": 46,
+    "name": "Paras",
+    "type": "Bicho / Planta",
+    "mainRoute": "Monte Moon",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png",
+    "encounters": [
+      {
+        "zone": "Monte Moon",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Parasect",
+    "type": "Bicho / Planta",
+    "mainRoute": "Zona Safari",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/47.png",
+    "encounters": [
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cueva Celeste",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Venonat",
+    "type": "Bicho / Veneno",
+    "mainRoute": "Ruta 12",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png",
+    "encounters": [
+      {
+        "zone": "Ruta 12",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 13",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 14",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 15",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Bond Bridge • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Berry Forest • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Venomoth",
+    "type": "Bicho / Veneno",
+    "mainRoute": "Berry Forest • Isla Tera",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/49.png",
+    "encounters": [
+      {
+        "zone": "Berry Forest • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Diglett",
+    "type": "Tierra",
+    "mainRoute": "Cueva Diglett",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
+    "encounters": [
+      {
+        "zone": "Cueva Diglett",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Dugtrio",
+    "type": "Tierra",
+    "mainRoute": "Cueva Diglett",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/51.png",
+    "encounters": [
+      {
+        "zone": "Cueva Diglett",
+        "details": "Caminar • Nv.29–31",
+        "probability": "5%",
+        "odds": "≈ 1 de cada 20"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Meowth",
+    "type": "Normal",
+    "mainRoute": "Ruta 5",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png",
+    "encounters": [
+      {
+        "zone": "Ruta 5",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 6",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 7",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 8",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Treasure Beach • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Kindle Road • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cape Brink • Isla Inta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Bond Bridge • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Five Isle Meadow • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Path • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruin Valley • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Canyon Entrance • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Sevault Canyon • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Persian",
+    "type": "Normal",
+    "mainRoute": "Treasure Beach • Isla Prima",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png",
+    "encounters": [
+      {
+        "zone": "Treasure Beach • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Kindle Road • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cape Brink • Isla Inta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Bond Bridge • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Five Isle Meadow • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Path • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruin Valley • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Canyon Entrance • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Sevault Canyon • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Psyduck",
+    "type": "Agua",
+    "mainRoute": "Ruta 4",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png",
+    "encounters": [
+      {
+        "zone": "Ruta 4",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 6",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 10",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 11",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 12",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 13",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 19",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 20",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 21",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 22",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 23",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 24",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 25",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Islas Espuma",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cueva Celeste",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Treasure Beach • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Kindle Road • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cape Brink • Isla Inta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Bond Bridge • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Berry Forest • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Icefall Cave • Isla Quarta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Five Isle Meadow • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Memorial Pillar • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Labyrinth • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Path • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruin Valley • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Green Path / Outcast Island • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Canyon Entrance • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruinas Tanoby • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Golduck",
+    "type": "Agua",
+    "mainRoute": "Islas Espuma",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/55.png",
+    "encounters": [
+      {
+        "zone": "Islas Espuma",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cueva Celeste",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cape Brink • Isla Inta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Mankey",
+    "type": "Lucha",
+    "mainRoute": "Ruta 3",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png",
+    "encounters": [
+      {
+        "zone": "Ruta 3",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 4",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 22",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 23",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Túnel Roca",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Primeape",
+    "type": "Lucha",
+    "mainRoute": "Ruta 23",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/57.png",
+    "encounters": [
+      {
+        "zone": "Ruta 23",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Calle Victoria",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cueva Celeste",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Growlithe",
+    "type": "Fuego",
+    "mainRoute": "Ruta 8",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/58.png",
+    "encounters": [
+      {
+        "zone": "Ruta 7",
+        "details": "Hierba • Nv.18–20",
+        "probability": "10%",
+        "odds": "≈ 1 de cada 10"
+      },
+      {
+        "zone": "Ruta 8",
+        "details": "Hierba • Nv.15–18",
+        "probability": "20%",
+        "odds": "≈ 1 de cada 5"
+      },
+      {
+        "zone": "Mansión Pokémon",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Arcanine",
+    "type": "Fuego",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Usa Piedra Fuego sobre Growlithe.",
+    "special": "Usa Piedra Fuego sobre Growlithe.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png",
+    "encounters": []
+  },
+  {
+    "id": 60,
+    "name": "Poliwag",
+    "type": "Agua",
+    "mainRoute": "Ruta 6",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/60.png",
+    "encounters": [
+      {
+        "zone": "Ruta 6",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 22",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 23",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 25",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cape Brink • Isla Inta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Poliwhirl",
+    "type": "Agua",
+    "mainRoute": "Ruta 6",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/61.png",
+    "encounters": [
+      {
+        "zone": "Ruta 6",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 22",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 23",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 25",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cape Brink • Isla Inta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Poliwrath",
+    "type": "Agua / Lucha",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Usa Piedra Agua sobre Poliwhirl.",
+    "special": "Usa Piedra Agua sobre Poliwhirl.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png",
+    "encounters": []
+  },
+  {
+    "id": 63,
+    "name": "Abra",
+    "type": "Psíquico",
+    "mainRoute": "Ruta 24",
+    "howToCatch": "Actúa en el primer turno: puede usar Teletransporte. Dormirlo con Somnífero o lanzar una bola inmediatamente es lo más práctico.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/63.png",
+    "encounters": [
+      {
+        "zone": "Ruta 24",
+        "details": "Hierba • Nv.8–12",
+        "probability": "15%",
+        "odds": "≈ 1 de cada 7"
+      },
+      {
+        "zone": "Ruta 25",
+        "details": "Hierba • Nv.9–12",
+        "probability": "15%",
+        "odds": "≈ 1 de cada 7"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Kadabra",
+    "type": "Psíquico",
+    "mainRoute": "Cueva Celeste",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png",
+    "encounters": [
+      {
+        "zone": "Cueva Celeste",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Alakazam",
+    "type": "Psíquico",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Intercambia a Kadabra para evolucionarlo.",
+    "special": "Intercambia a Kadabra para evolucionarlo.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png",
+    "encounters": []
+  },
+  {
+    "id": 66,
+    "name": "Machop",
+    "type": "Lucha",
+    "mainRoute": "Túnel Roca",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png",
+    "encounters": [
+      {
+        "zone": "Túnel Roca",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Calle Victoria",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Mt. Ember • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Machoke",
+    "type": "Lucha",
+    "mainRoute": "Calle Victoria",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/67.png",
+    "encounters": [
+      {
+        "zone": "Calle Victoria",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cueva Celeste",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Mt. Ember • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Machamp",
+    "type": "Lucha",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Intercambia a Machoke para evolucionarlo.",
+    "special": "Intercambia a Machoke para evolucionarlo.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png",
+    "encounters": []
+  },
+  {
+    "id": 69,
+    "name": "Bellsprout",
+    "type": "Planta / Veneno",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "No aparece salvaje en Rojo Fuego; exclusivo de Verde Hoja.",
+    "special": "No aparece salvaje en Rojo Fuego; exclusivo de Verde Hoja.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png",
+    "encounters": []
+  },
+  {
+    "id": 70,
+    "name": "Weepinbell",
+    "type": "Planta / Veneno",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Exclusivo de Verde Hoja / evolución de Bellsprout.",
+    "special": "Exclusivo de Verde Hoja / evolución de Bellsprout.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/70.png",
+    "encounters": []
+  },
+  {
+    "id": 71,
+    "name": "Victreebel",
+    "type": "Planta / Veneno",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Exclusivo de Verde Hoja / Piedra Hoja sobre Weepinbell.",
+    "special": "Exclusivo de Verde Hoja / Piedra Hoja sobre Weepinbell.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png",
+    "encounters": []
+  },
+  {
+    "id": 72,
+    "name": "Tentacool",
+    "type": "Agua / Veneno",
+    "mainRoute": "Ruta 4",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/72.png",
+    "encounters": [
+      {
+        "zone": "Ruta 4",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 10",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 11",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 12",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 13",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 19",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 20",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 21",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 24",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Memorial Pillar • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Labyrinth • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Path • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Green Path / Outcast Island • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruinas Tanoby • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Tentacruel",
+    "type": "Agua / Veneno",
+    "mainRoute": "Memorial Pillar • Isla Quinta",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/73.png",
+    "encounters": [
+      {
+        "zone": "Memorial Pillar • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Labyrinth • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Path • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Green Path / Outcast Island • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruinas Tanoby • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Geodude",
+    "type": "Roca / Tierra",
+    "mainRoute": "Monte Moon",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/74.png",
+    "encounters": [
+      {
+        "zone": "Monte Moon",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Túnel Roca",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Calle Victoria",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Kindle Road • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Mt. Ember • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Sevault Canyon • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Graveler",
+    "type": "Roca / Tierra",
+    "mainRoute": "Túnel Roca",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/75.png",
+    "encounters": [
+      {
+        "zone": "Túnel Roca",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Golem",
+    "type": "Roca / Tierra",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Intercambia a Graveler para evolucionarlo.",
+    "special": "Intercambia a Graveler para evolucionarlo.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+    "encounters": []
+  },
+  {
+    "id": 77,
+    "name": "Ponyta",
+    "type": "Fuego",
+    "mainRoute": "Kindle Road • Isla Prima",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
+    "encounters": [
+      {
+        "zone": "Kindle Road • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Mt. Ember • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Rapidash",
+    "type": "Fuego",
+    "mainRoute": "Kindle Road • Isla Prima",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png",
+    "encounters": [
+      {
+        "zone": "Kindle Road • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Mt. Ember • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Slowpoke",
+    "type": "Agua / Psíquico",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "No aparece salvaje en Rojo Fuego; exclusivo de Verde Hoja.",
+    "special": "No aparece salvaje en Rojo Fuego; exclusivo de Verde Hoja.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/79.png",
+    "encounters": []
+  },
+  {
+    "id": 80,
+    "name": "Slowbro",
+    "type": "Agua / Psíquico",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Exclusivo de Verde Hoja / evolución de Slowpoke.",
+    "special": "Exclusivo de Verde Hoja / evolución de Slowpoke.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
+    "encounters": []
+  },
+  {
+    "id": 81,
+    "name": "Magnemite",
+    "type": "Eléctrico / Acero",
+    "mainRoute": "Central Eléctrica",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png",
+    "encounters": [
+      {
+        "zone": "Central Eléctrica",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Magneton",
+    "type": "Eléctrico / Acero",
+    "mainRoute": "Central Eléctrica",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
+    "encounters": [
+      {
+        "zone": "Central Eléctrica",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cueva Celeste",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Farfetch'd",
+    "type": "Normal / Volador",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Intercambio dentro del juego.",
+    "special": "Intercambio dentro del juego.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/83.png",
+    "encounters": []
+  },
+  {
+    "id": 84,
+    "name": "Doduo",
+    "type": "Normal / Volador",
+    "mainRoute": "Ruta 16",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/84.png",
+    "encounters": [
+      {
+        "zone": "Ruta 16",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 17",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 18",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Dodrio",
+    "type": "Normal / Volador",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Doduo al Nv.31.",
+    "special": "Evoluciona Doduo al Nv.31.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/85.png",
+    "encounters": []
+  },
+  {
+    "id": 86,
+    "name": "Seel",
+    "type": "Agua",
+    "mainRoute": "Islas Espuma",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/86.png",
+    "encounters": [
+      {
+        "zone": "Islas Espuma",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Icefall Cave • Isla Quarta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Dewgong",
+    "type": "Agua / Hielo",
+    "mainRoute": "Islas Espuma",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/87.png",
+    "encounters": [
+      {
+        "zone": "Islas Espuma",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Icefall Cave • Isla Quarta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Grimer",
+    "type": "Veneno",
+    "mainRoute": "Mansión Pokémon",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/88.png",
+    "encounters": [
+      {
+        "zone": "Mansión Pokémon",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Muk",
+    "type": "Veneno",
+    "mainRoute": "Sin datos",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "No tiene encuentro salvaje directo en esta base de Rojo Fuego.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/89.png",
+    "encounters": []
+  },
+  {
+    "id": 90,
+    "name": "Shellder",
+    "type": "Agua",
+    "mainRoute": "Sin datos",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "No tiene encuentro salvaje directo en esta base de Rojo Fuego.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/90.png",
+    "encounters": []
+  },
+  {
+    "id": 91,
+    "name": "Cloyster",
+    "type": "Agua / Hielo",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Usa Piedra Agua sobre Shellder.",
+    "special": "Usa Piedra Agua sobre Shellder.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png",
+    "encounters": []
+  },
+  {
+    "id": 92,
+    "name": "Gastly",
+    "type": "Fantasma / Veneno",
+    "mainRoute": "Torre Pokémon",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
+    "encounters": [
+      {
+        "zone": "Torre Pokémon",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Lost Cave • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Haunter",
+    "type": "Fantasma / Veneno",
+    "mainRoute": "Torre Pokémon",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/93.png",
+    "encounters": [
+      {
+        "zone": "Torre Pokémon",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Lost Cave • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Gengar",
+    "type": "Fantasma / Veneno",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Intercambia a Haunter para evolucionarlo.",
+    "special": "Intercambia a Haunter para evolucionarlo.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+    "encounters": []
+  },
+  {
+    "id": 95,
+    "name": "Onix",
+    "type": "Roca / Tierra",
+    "mainRoute": "Túnel Roca",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+    "encounters": [
+      {
+        "zone": "Túnel Roca",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Calle Victoria",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Sevault Canyon • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Drowzee",
+    "type": "Psíquico",
+    "mainRoute": "Ruta 11",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png",
+    "encounters": [
+      {
+        "zone": "Ruta 11",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Berry Forest • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Hypno",
+    "type": "Psíquico",
+    "mainRoute": "Berry Forest • Isla Tera",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png",
+    "encounters": [
+      {
+        "zone": "Berry Forest • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Krabby",
+    "type": "Agua",
+    "mainRoute": "Ruta 4",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/98.png",
+    "encounters": [
+      {
+        "zone": "Ruta 4",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 10",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 11",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 12",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 13",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 19",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 20",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 21",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 24",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Kingler",
+    "type": "Agua",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Krabby al Nv.28.",
+    "special": "Evoluciona Krabby al Nv.28.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png",
+    "encounters": []
+  },
+  {
+    "id": 100,
+    "name": "Voltorb",
+    "type": "Eléctrico",
+    "mainRoute": "Ruta 10",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png",
+    "encounters": [
+      {
+        "zone": "Ruta 10",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Central Eléctrica",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Electrode",
+    "type": "Eléctrico",
+    "mainRoute": "Cueva Celeste",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png",
+    "encounters": [
+      {
+        "zone": "Cueva Celeste",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Exeggcute",
+    "type": "Planta / Psíquico",
+    "mainRoute": "Zona Safari",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/102.png",
+    "encounters": [
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Berry Forest • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Exeggutor",
+    "type": "Planta / Psíquico",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Usa Piedra Hoja sobre Exeggcute.",
+    "special": "Usa Piedra Hoja sobre Exeggcute.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png",
+    "encounters": []
+  },
+  {
+    "id": 104,
+    "name": "Cubone",
+    "type": "Tierra",
+    "mainRoute": "Torre Pokémon",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/104.png",
+    "encounters": [
+      {
+        "zone": "Torre Pokémon",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Sevault Canyon • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Marowak",
+    "type": "Tierra",
+    "mainRoute": "Calle Victoria",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/105.png",
+    "encounters": [
+      {
+        "zone": "Calle Victoria",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Sevault Canyon • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Hitmonlee",
+    "type": "Lucha",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Premio del Dojo de Lucha en Ciudad Azafrán: elige entre Hitmonlee y Hitmonchan.",
+    "special": "Premio del Dojo de Lucha en Ciudad Azafrán: elige entre Hitmonlee y Hitmonchan.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/106.png",
+    "encounters": []
+  },
+  {
+    "id": 107,
+    "name": "Hitmonchan",
+    "type": "Lucha",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Premio del Dojo de Lucha en Ciudad Azafrán: elige entre Hitmonlee y Hitmonchan.",
+    "special": "Premio del Dojo de Lucha en Ciudad Azafrán: elige entre Hitmonlee y Hitmonchan.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png",
+    "encounters": []
+  },
+  {
+    "id": 108,
+    "name": "Lickitung",
+    "type": "Normal",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Intercambio dentro del juego.",
+    "special": "Intercambio dentro del juego.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/108.png",
+    "encounters": []
+  },
+  {
+    "id": 109,
+    "name": "Koffing",
+    "type": "Veneno",
+    "mainRoute": "Mansión Pokémon",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/109.png",
+    "encounters": [
+      {
+        "zone": "Mansión Pokémon",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Weezing",
+    "type": "Veneno",
+    "mainRoute": "Mansión Pokémon",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/110.png",
+    "encounters": [
+      {
+        "zone": "Mansión Pokémon",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Rhyhorn",
+    "type": "Tierra / Roca",
+    "mainRoute": "Zona Safari",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/111.png",
+    "encounters": [
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Rhydon",
+    "type": "Tierra / Roca",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Rhyhorn al Nv.42.",
+    "special": "Evoluciona Rhyhorn al Nv.42.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png",
+    "encounters": []
+  },
+  {
+    "id": 113,
+    "name": "Chansey",
+    "type": "Normal",
+    "mainRoute": "Zona Safari",
+    "howToCatch": "Área 3 es el mejor sector. Es difícil de capturar y puede huir; lleva paciencia.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/113.png",
+    "encounters": [
+      {
+        "zone": "Zona Safari",
+        "details": "Safari • Área 3 • Nv.26",
+        "probability": "4%",
+        "odds": "≈ 1 de cada 25"
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Tangela",
+    "type": "Planta",
+    "mainRoute": "Ruta 21",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/114.png",
+    "encounters": [
+      {
+        "zone": "Ruta 21",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Treasure Beach • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Kangaskhan",
+    "type": "Normal",
+    "mainRoute": "Zona Safari",
+    "howToCatch": "Área 2. Genera muchos encuentros antes de quedarte sin pasos.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
+    "encounters": [
+      {
+        "zone": "Zona Safari",
+        "details": "Safari • Área 2 • Nv.25",
+        "probability": "4%",
+        "odds": "≈ 1 de cada 25"
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Horsea",
+    "type": "Agua",
+    "mainRoute": "Ruta 4",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/116.png",
+    "encounters": [
+      {
+        "zone": "Ruta 4",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 10",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 11",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 12",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 13",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 19",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 20",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 21",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 24",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Memorial Pillar • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Labyrinth • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Path • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Green Path / Outcast Island • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruinas Tanoby • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Seadra",
+    "type": "Agua",
+    "mainRoute": "Ruta 19",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/117.png",
+    "encounters": [
+      {
+        "zone": "Ruta 19",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 20",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 21",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Memorial Pillar • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Labyrinth • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Path • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Green Path / Outcast Island • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruinas Tanoby • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Goldeen",
+    "type": "Agua",
+    "mainRoute": "Ruta 6",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/118.png",
+    "encounters": [
+      {
+        "zone": "Ruta 6",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 22",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 23",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 25",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cape Brink • Isla Inta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "name": "Seaking",
+    "type": "Agua",
+    "mainRoute": "Zona Safari",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/119.png",
+    "encounters": [
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Staryu",
+    "type": "Agua",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "No aparece salvaje en Rojo Fuego; exclusivo de Verde Hoja.",
+    "special": "No aparece salvaje en Rojo Fuego; exclusivo de Verde Hoja.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/120.png",
+    "encounters": []
+  },
+  {
+    "id": 121,
+    "name": "Starmie",
+    "type": "Agua / Psíquico",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Exclusivo de Verde Hoja / Piedra Agua sobre Staryu.",
+    "special": "Exclusivo de Verde Hoja / Piedra Agua sobre Staryu.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/121.png",
+    "encounters": []
+  },
+  {
+    "id": 122,
+    "name": "Mr. Mime",
+    "type": "Psíquico",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Intercambio dentro del juego.",
+    "special": "Intercambio dentro del juego.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/122.png",
+    "encounters": []
+  },
+  {
+    "id": 123,
+    "name": "Scyther",
+    "type": "Bicho / Volador",
+    "mainRoute": "Zona Safari",
+    "howToCatch": "En Safari, prioriza Área 1. No puedes debilitarlo: lanza Safari Balls y evita perder pasos.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/123.png",
+    "encounters": [
+      {
+        "zone": "Zona Safari",
+        "details": "Safari • Área 1 • Nv.23",
+        "probability": "4%",
+        "odds": "≈ 1 de cada 25"
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Jynx",
+    "type": "Hielo / Psíquico",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Intercambio dentro del juego.",
+    "special": "Intercambio dentro del juego.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/124.png",
+    "encounters": []
+  },
+  {
+    "id": 125,
+    "name": "Electabuzz",
+    "type": "Eléctrico",
+    "mainRoute": "Central Eléctrica",
+    "howToCatch": "En la Central Eléctrica genera encuentros continuamente. Más adelante puedes usar el truco de Repelente con líder Nv.35.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/125.png",
+    "encounters": [
+      {
+        "zone": "Central Eléctrica",
+        "details": "Caminar • Nv.32–35",
+        "probability": "5%",
+        "odds": "≈ 1 de cada 20"
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Magmar",
+    "type": "Fuego",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "No aparece salvaje en Rojo Fuego; exclusivo de Verde Hoja.",
+    "special": "No aparece salvaje en Rojo Fuego; exclusivo de Verde Hoja.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png",
+    "encounters": []
+  },
+  {
+    "id": 127,
+    "name": "Pinsir",
+    "type": "Bicho",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "No aparece salvaje en Rojo Fuego; exclusivo de Verde Hoja.",
+    "special": "No aparece salvaje en Rojo Fuego; exclusivo de Verde Hoja.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/127.png",
+    "encounters": []
+  },
+  {
+    "id": 128,
+    "name": "Tauros",
+    "type": "Normal",
+    "mainRoute": "Zona Safari",
+    "howToCatch": "Área 4. Usa Safari Balls; la dificultad principal es que aparezca y no huya.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/128.png",
+    "encounters": [
+      {
+        "zone": "Zona Safari",
+        "details": "Safari • Área 4 • Nv.25",
+        "probability": "4%",
+        "odds": "≈ 1 de cada 25"
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "name": "Magikarp",
+    "type": "Agua",
+    "mainRoute": "Ruta 4",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png",
+    "encounters": [
+      {
+        "zone": "Ruta 4",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 6",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 10",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 11",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 12",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 13",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 19",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 20",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 21",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 22",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 23",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 24",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 25",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Zona Safari",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cape Brink • Isla Inta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "name": "Gyarados",
+    "type": "Agua / Volador",
+    "mainRoute": "Ruta 4",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png",
+    "encounters": [
+      {
+        "zone": "Ruta 4",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 6",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 10",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 11",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 12",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 13",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 19",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 20",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 21",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 22",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 23",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 24",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 25",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cape Brink • Isla Inta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Memorial Pillar • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Labyrinth • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Path • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Green Path / Outcast Island • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruinas Tanoby • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "name": "Lapras",
+    "type": "Agua / Hielo",
+    "mainRoute": "Icefall Cave • Isla Quarta",
+    "howToCatch": "Surfea en el agua interior correcta de Icefall Cave; la clave es hacer muchos encuentros.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png",
+    "encounters": [
+      {
+        "zone": "Icefall Cave • Isla Quarta",
+        "details": "Surf • Nv.30–45",
+        "probability": "1%",
+        "odds": "≈ 1 de cada 100"
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "name": "Ditto",
+    "type": "Normal",
+    "mainRoute": "Ruta 13",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png",
+    "encounters": [
+      {
+        "zone": "Ruta 13",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 14",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruta 15",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Mansión Pokémon",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Cueva Celeste",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "name": "Eevee",
+    "type": "Normal",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Regalo único en Ciudad Azulona.",
+    "special": "Regalo único en Ciudad Azulona.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+    "encounters": []
+  },
+  {
+    "id": 134,
+    "name": "Vaporeon",
+    "type": "Agua",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Piedra Agua sobre Eevee.",
+    "special": "Piedra Agua sobre Eevee.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png",
+    "encounters": []
+  },
+  {
+    "id": 135,
+    "name": "Jolteon",
+    "type": "Eléctrico",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Piedra Trueno sobre Eevee.",
+    "special": "Piedra Trueno sobre Eevee.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/135.png",
+    "encounters": []
+  },
+  {
+    "id": 136,
+    "name": "Flareon",
+    "type": "Fuego",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Piedra Fuego sobre Eevee.",
+    "special": "Piedra Fuego sobre Eevee.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
+    "encounters": []
+  },
+  {
+    "id": 137,
+    "name": "Porygon",
+    "type": "Normal",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Premio del Casino de Ciudad Azulona.",
+    "special": "Premio del Casino de Ciudad Azulona.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png",
+    "encounters": []
+  },
+  {
+    "id": 138,
+    "name": "Omanyte",
+    "type": "Roca / Agua",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Revive el Fósil Helix en Isla Canela.",
+    "special": "Revive el Fósil Helix en Isla Canela.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/138.png",
+    "encounters": []
+  },
+  {
+    "id": 139,
+    "name": "Omastar",
+    "type": "Roca / Agua",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Omanyte al Nv.40.",
+    "special": "Evoluciona Omanyte al Nv.40.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/139.png",
+    "encounters": []
+  },
+  {
+    "id": 140,
+    "name": "Kabuto",
+    "type": "Roca / Agua",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Revive el Fósil Domo en Isla Canela.",
+    "special": "Revive el Fósil Domo en Isla Canela.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/140.png",
+    "encounters": []
+  },
+  {
+    "id": 141,
+    "name": "Kabutops",
+    "type": "Roca / Agua",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Kabuto al Nv.40.",
+    "special": "Evoluciona Kabuto al Nv.40.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png",
+    "encounters": []
+  },
+  {
+    "id": 142,
+    "name": "Aerodactyl",
+    "type": "Roca / Volador",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Revive el Ámbar Viejo en Isla Canela.",
+    "special": "Revive el Ámbar Viejo en Isla Canela.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/142.png",
+    "encounters": []
+  },
+  {
+    "id": 143,
+    "name": "Snorlax",
+    "type": "Normal",
+    "mainRoute": "Ruta 12",
+    "howToCatch": "Guarda antes de usar la Poké Flauta. Déjalo en rojo y aplica Sueño/Parálisis.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+    "encounters": [
+      {
+        "zone": "Ruta 12",
+        "details": "Encuentro fijo • Nv.30",
+        "probability": "100%",
+        "odds": "Encuentro fijo"
+      },
+      {
+        "zone": "Ruta 16",
+        "details": "Encuentro fijo • Nv.30",
+        "probability": "100%",
+        "odds": "Encuentro fijo"
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Articuno",
+    "type": "Hielo / Volador",
+    "mainRoute": "Islas Espuma",
+    "howToCatch": "Guarda antes del encuentro; PS en rojo + estado + Ultra/Timer Balls.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/144.png",
+    "encounters": [
+      {
+        "zone": "Islas Espuma",
+        "details": "Encuentro fijo • Nv.50",
+        "probability": "100%",
+        "odds": "Encuentro fijo"
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Zapdos",
+    "type": "Eléctrico / Volador",
+    "mainRoute": "Central Eléctrica",
+    "howToCatch": "Guarda antes del encuentro; PS en rojo + estado + Ultra/Timer Balls.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png",
+    "encounters": [
+      {
+        "zone": "Central Eléctrica",
+        "details": "Encuentro fijo • Nv.50",
+        "probability": "100%",
+        "odds": "Encuentro fijo"
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "name": "Moltres",
+    "type": "Fuego / Volador",
+    "mainRoute": "Mt. Ember • Isla Prima",
+    "howToCatch": "Guarda antes del encuentro; PS en rojo + estado + Ultra/Timer Balls.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png",
+    "encounters": [
+      {
+        "zone": "Mt. Ember • Isla Prima",
+        "details": "Encuentro fijo • Nv.50",
+        "probability": "100%",
+        "odds": "Encuentro fijo"
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Dratini",
+    "type": "Dragón",
+    "mainRoute": "Zona Safari",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png",
+    "encounters": [
+      {
+        "zone": "Zona Safari",
+        "details": "Supercaña • Nv.15–25",
+        "probability": "15%",
+        "odds": "≈ 1 de cada 7"
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "name": "Dragonair",
+    "type": "Dragón",
+    "mainRoute": "Zona Safari",
+    "howToCatch": "Es solo ~1%; normalmente conviene capturar Dratini y evolucionarlo.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/148.png",
+    "encounters": [
+      {
+        "zone": "Zona Safari",
+        "details": "Supercaña • Nv.25–35",
+        "probability": "1%",
+        "odds": "≈ 1 de cada 100"
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Dragonite",
+    "type": "Dragón / Volador",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "Evoluciona Dragonair al Nv.55.",
+    "special": "Evoluciona Dragonair al Nv.55.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png",
+    "encounters": []
+  },
+  {
+    "id": 150,
+    "name": "Mewtwo",
+    "type": "Psíquico",
+    "mainRoute": "Cueva Celeste",
+    "howToCatch": "La Master Ball es la opción más segura; sin ella, usa Sueño/Parálisis y Ultra/Timer Balls.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
+    "encounters": [
+      {
+        "zone": "Cueva Celeste",
+        "details": "Encuentro fijo • Nv.70",
+        "probability": "100%",
+        "odds": "Encuentro fijo"
+      }
+    ]
+  },
+  {
+    "id": 151,
+    "name": "Mew",
+    "type": "Psíquico",
+    "mainRoute": "Evolución / regalo / intercambio",
+    "howToCatch": "No se obtiene normalmente en una partida estándar de Rojo Fuego sin distribución/evento externo.",
+    "special": "No se obtiene normalmente en una partida estándar de Rojo Fuego sin distribución/evento externo.",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png",
+    "encounters": []
+  },
+  {
+    "id": 161,
+    "name": "Sentret",
+    "type": "Normal",
+    "mainRoute": "Five Isle Meadow • Isla Quinta",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/161.png",
+    "encounters": [
+      {
+        "zone": "Five Isle Meadow • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Path • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Canyon Entrance • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "name": "Ledyba",
+    "type": "Bicho / Volador",
+    "mainRoute": "Pattern Bush • Isla Exta",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/165.png",
+    "encounters": [
+      {
+        "zone": "Pattern Bush • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "name": "Spinarak",
+    "type": "Bicho / Veneno",
+    "mainRoute": "Pattern Bush • Isla Exta",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/167.png",
+    "encounters": [
+      {
+        "zone": "Pattern Bush • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 177,
+    "name": "Natu",
+    "type": "Psíquico / Volador",
+    "mainRoute": "Ruin Valley • Isla Exta",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/177.png",
+    "encounters": [
+      {
+        "zone": "Ruin Valley • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 187,
+    "name": "Hoppip",
+    "type": "Planta / Volador",
+    "mainRoute": "Five Isle Meadow • Isla Quinta",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/187.png",
+    "encounters": [
+      {
+        "zone": "Five Isle Meadow • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Memorial Pillar • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Labyrinth • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 193,
+    "name": "Yanma",
+    "type": "Bicho / Volador",
+    "mainRoute": "Ruin Valley • Isla Exta",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/193.png",
+    "encounters": [
+      {
+        "zone": "Ruin Valley • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 194,
+    "name": "Wooper",
+    "type": "Agua / Tierra",
+    "mainRoute": "Icefall Cave • Isla Quarta",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/194.png",
+    "encounters": [
+      {
+        "zone": "Icefall Cave • Isla Quarta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruin Valley • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 198,
+    "name": "Murkrow",
+    "type": "Siniestro / Volador",
+    "mainRoute": "Lost Cave • Isla Quinta",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/198.png",
+    "encounters": [
+      {
+        "zone": "Lost Cave • Isla Quinta",
+        "details": "Caminar • Room 14 • Nv.15–22",
+        "probability": "20%",
+        "odds": "≈ 1 de cada 5"
+      }
+    ]
+  },
+  {
+    "id": 201,
+    "name": "Unown",
+    "type": "Psíquico",
+    "mainRoute": "Ruinas Tanoby • Isla Sétima",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/201.png",
+    "encounters": [
+      {
+        "zone": "Ruinas Tanoby • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 202,
+    "name": "Wobbuffet",
+    "type": "Psíquico",
+    "mainRoute": "Cueva Celeste",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/202.png",
+    "encounters": [
+      {
+        "zone": "Cueva Celeste",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruin Valley • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "name": "Dunsparce",
+    "type": "Normal",
+    "mainRoute": "Three Isle Path • Isla Tera",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/206.png",
+    "encounters": [
+      {
+        "zone": "Three Isle Path • Isla Tera",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 211,
+    "name": "Qwilfish",
+    "type": "Agua / Veneno",
+    "mainRoute": "Memorial Pillar • Isla Quinta",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/211.png",
+    "encounters": [
+      {
+        "zone": "Memorial Pillar • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Labyrinth • Isla Quinta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Water Path • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Green Path / Outcast Island • Isla Exta",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Ruinas Tanoby • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 214,
+    "name": "Heracross",
+    "type": "Bicho / Lucha",
+    "mainRoute": "Pattern Bush • Isla Exta",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/214.png",
+    "encounters": [
+      {
+        "zone": "Pattern Bush • Isla Exta",
+        "details": "Hierba • Nv.15–30",
+        "probability": "20%",
+        "odds": "≈ 1 de cada 5"
+      }
+    ]
+  },
+  {
+    "id": 218,
+    "name": "Slugma",
+    "type": "Fuego",
+    "mainRoute": "Mt. Ember • Isla Prima",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/218.png",
+    "encounters": [
+      {
+        "zone": "Mt. Ember • Isla Prima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 227,
+    "name": "Skarmory",
+    "type": "Acero / Volador",
+    "mainRoute": "Sevault Canyon • Isla Sétima",
+    "howToCatch": "Exclusivo de Rojo Fuego en Sevault Canyon. Reduce PS con cuidado y aplica estado.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/227.png",
+    "encounters": [
+      {
+        "zone": "Sevault Canyon • Isla Sétima",
+        "details": "Hierba • Nv.30",
+        "probability": "5%",
+        "odds": "≈ 1 de cada 20"
+      }
+    ]
+  },
+  {
+    "id": 231,
+    "name": "Phanpy",
+    "type": "Tierra",
+    "mainRoute": "Canyon Entrance • Isla Sétima",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/231.png",
+    "encounters": [
+      {
+        "zone": "Canyon Entrance • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      },
+      {
+        "zone": "Sevault Canyon • Isla Sétima",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 246,
+    "name": "Larvitar",
+    "type": "Roca / Tierra",
+    "mainRoute": "Sevault Canyon • Isla Sétima",
+    "howToCatch": "No uses Repelente con líder de nivel alto: Larvitar aparece a niveles bajos y podrías bloquearlo.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/246.png",
+    "encounters": [
+      {
+        "zone": "Sevault Canyon • Isla Sétima",
+        "details": "Hierba • Nv.15–20",
+        "probability": "5%",
+        "odds": "≈ 1 de cada 20"
+      }
+    ]
+  },
+  {
+    "id": 249,
+    "name": "Lugia",
+    "type": "Psíquico / Volador",
+    "mainRoute": "Navel Rock • Switch",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png",
+    "encounters": [
+      {
+        "zone": "Navel Rock • Switch",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 250,
+    "name": "Ho-Oh",
+    "type": "Fuego / Volador",
+    "mainRoute": "Navel Rock • Switch",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/250.png",
+    "encounters": [
+      {
+        "zone": "Navel Rock • Switch",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  },
+  {
+    "id": 386,
+    "name": "Deoxys",
+    "type": "Psíquico",
+    "mainRoute": "Birth Island • Switch",
+    "howToCatch": "Si aparece salvaje: baja sus PS, aplica Sueño o Parálisis cuando sea posible y usa la mejor Poké Ball disponible.",
+    "special": "",
+    "imageURL": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/386.png",
+    "encounters": [
+      {
+        "zone": "Birth Island • Switch",
+        "details": "Encuentro salvaje • Según zona",
+        "probability": "—",
+        "odds": "Tasa exacta pendiente"
+      }
+    ]
+  }
+]

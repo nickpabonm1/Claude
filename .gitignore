@@ -6,3 +6,5 @@ DerivedData/
 *.xcodeproj/
 !project.yml
 build/
+CalorieTrack/Info.plist
+PokemonRojoFuegoDex/PokemonRojoFuegoDex/Info.plist

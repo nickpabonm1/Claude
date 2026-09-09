@@ -1,29 +1,37 @@
 #!/usr/bin/env bash
 #
-# Genera un .ipa de CalorieTrack. Requiere macOS + Xcode 15+ y XcodeGen.
+# Genera un .ipa. Requiere macOS + Xcode 15+ y XcodeGen (brew install xcodegen).
 #
-#   ./Scripts/build-ipa.sh                 -> .ipa SIN firmar (build/CalorieTrack-unsigned.ipa)
-#   ./Scripts/build-ipa.sh --signed TEAMID -> .ipa firmado con tu cuenta de desarrollador
+#   ./Scripts/build-ipa.sh                              -> CalorieTrack, sin firmar
+#   ./Scripts/build-ipa.sh --app PokemonRojoFuegoDex    -> Rojo Fuego Dex, sin firmar
+#   ./Scripts/build-ipa.sh --signed ABCDE12345          -> firmado con tu Team ID
+#   ./Scripts/build-ipa.sh --signed ABCDE12345 --method ad-hoc
 #
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
 ROOT="$PWD"
-BUILD="$ROOT/build"
-ARCHIVE="$BUILD/CalorieTrack.xcarchive"
 
+APP="CalorieTrack"
 SIGNED=false
 TEAM_ID=""
 METHOD="development"
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
+    --app) APP="${2:-}"; shift 2 ;;
     --signed) SIGNED=true; TEAM_ID="${2:-}"; shift 2 ;;
     --method) METHOD="${2:-development}"; shift 2 ;;
-    -h|--help) sed -n '2,9p' "$0"; exit 0 ;;
+    -h|--help) sed -n '2,10p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
     *) echo "Opción desconocida: $1" >&2; exit 1 ;;
   esac
 done
+
+case "$APP" in
+  CalorieTrack)        DIR="$ROOT" ;;
+  PokemonRojoFuegoDex) DIR="$ROOT/PokemonRojoFuegoDex" ;;
+  *) echo "App desconocida: $APP (usa CalorieTrack o PokemonRojoFuegoDex)" >&2; exit 1 ;;
+esac
 
 if [[ "$SIGNED" == true && -z "$TEAM_ID" ]]; then
   echo "Falta el Team ID: ./Scripts/build-ipa.sh --signed ABCDE12345" >&2
@@ -33,17 +41,21 @@ fi
 command -v xcodebuild >/dev/null || { echo "Necesitas Xcode instalado." >&2; exit 1; }
 command -v xcodegen  >/dev/null || { echo "Necesitas XcodeGen: brew install xcodegen" >&2; exit 1; }
 
-echo "==> Generando CalorieTrack.xcodeproj"
+cd "$DIR"
+BUILD="$DIR/build"
+ARCHIVE="$BUILD/$APP.xcarchive"
+
+echo "==> Generando $APP.xcodeproj"
 xcodegen generate
 
 rm -rf "$BUILD"
 mkdir -p "$BUILD"
 
 if [[ "$SIGNED" == true ]]; then
-  echo "==> Archivando (firmado, team $TEAM_ID)"
+  echo "==> Archivando $APP (firmado, team $TEAM_ID)"
   xcodebuild archive \
-    -project CalorieTrack.xcodeproj \
-    -scheme CalorieTrack \
+    -project "$APP.xcodeproj" \
+    -scheme "$APP" \
     -configuration Release \
     -destination 'generic/platform=iOS' \
     -archivePath "$ARCHIVE" \
@@ -73,10 +85,10 @@ PLIST
 
   echo "Listo: $(ls "$BUILD/export"/*.ipa)"
 else
-  echo "==> Archivando (sin firmar)"
+  echo "==> Archivando $APP (sin firmar)"
   xcodebuild archive \
-    -project CalorieTrack.xcodeproj \
-    -scheme CalorieTrack \
+    -project "$APP.xcodeproj" \
+    -scheme "$APP" \
     -configuration Release \
     -destination 'generic/platform=iOS' \
     -archivePath "$ARCHIVE" \
@@ -86,14 +98,14 @@ else
     CODE_SIGN_ENTITLEMENTS="" \
     DEVELOPMENT_TEAM=""
 
-  APP="$ARCHIVE/Products/Applications/CalorieTrack.app"
-  [[ -d "$APP" ]] || { echo "No se encontró $APP" >&2; exit 1; }
+  APP_BUNDLE="$ARCHIVE/Products/Applications/$APP.app"
+  [[ -d "$APP_BUNDLE" ]] || { echo "No se encontró $APP_BUNDLE" >&2; exit 1; }
 
   echo "==> Empaquetando Payload/"
   rm -rf "$BUILD/Payload"
   mkdir -p "$BUILD/Payload"
-  cp -R "$APP" "$BUILD/Payload/"
-  (cd "$BUILD" && zip -qry CalorieTrack-unsigned.ipa Payload)
+  cp -R "$APP_BUNDLE" "$BUILD/Payload/"
+  (cd "$BUILD" && zip -qry "$APP-unsigned.ipa" Payload)
 
-  echo "Listo: $BUILD/CalorieTrack-unsigned.ipa (sin firmar; instálalo con Sideloadly/AltStore)"
+  echo "Listo: $BUILD/$APP-unsigned.ipa (sin firmar; instálalo con Sideloadly/AltStore)"
 fi
