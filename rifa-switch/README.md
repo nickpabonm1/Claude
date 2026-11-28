@@ -71,4 +71,5 @@ public/index.html  Página
 public/app.js      Lógica de la página (tablero, cuenta, comprobantes, panel)
 public/styles.css  Diseño (modo claro y oscuro)
 artifact/          Versión anterior publicada en Claude (sin servidor)
+wix/               Versión para Wix (Velo + CMS + miembros de Wix), ver wix/LEEME.md
 ```

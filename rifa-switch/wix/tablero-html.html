@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+body{margin:0}img{max-width:100%}
+/* Layout: ticket-booth page; prize hero beside the live counter, then the 400-number board; a sheet opens per number, a cart bar collects picks. */
+:root{
+  --bg:#f3f4f8; --surface:#ffffff; --ink:#151a2e; --muted:#5d6480; --line:#dde0ea;
+  --accent:#e23a2e; --accent-ink:#ffffff; --blue:#1f8fe0; --wa:#1fa855;
+  --free:#ffffff; --free-ink:#2a3150;
+  --sel:#ffd166; --sel-ink:#5a3d00;
+  --pend:#bfe0ff; --pend-ink:#0b4a80;
+  --paid:#2fb36b; --paid-ink:#ffffff;
+  --pick:#151a2e; --pick-ink:#ffffff;
+  --shadow:0 1px 2px rgba(21,26,46,.06),0 8px 24px rgba(21,26,46,.08);
+  --f-display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --f-body:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1120; --surface:#171b2e; --ink:#eef0f8; --muted:#9aa1bd; --line:#2a3049;
+  --accent:#ff5a4c; --accent-ink:#ffffff; --blue:#4fb0ff; --wa:#25c063;
+  --free:#1d2238; --free-ink:#d6daec; --sel:#e0a92a; --sel-ink:#241800;
+  --pend:#22507e; --pend-ink:#d8ecff; --paid:#27985b; --paid-ink:#ffffff;
+  --pick:#eef0f8; --pick-ink:#0e1120;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1120; --surface:#171b2e; --ink:#eef0f8; --muted:#9aa1bd; --line:#2a3049;
+  --accent:#ff5a4c; --accent-ink:#ffffff; --blue:#4fb0ff; --wa:#25c063;
+  --free:#1d2238; --free-ink:#d6daec; --sel:#e0a92a; --sel-ink:#241800;
+  --pend:#22507e; --pend-ink:#d8ecff; --paid:#27985b; --paid-ink:#ffffff;
+  --pick:#eef0f8; --pick-ink:#0e1120;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35); color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5}
+.wrap{max-width:1120px;margin:0 auto;padding-block:20px 120px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:24px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.01em}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+button{font:inherit;cursor:pointer}
+a{color:inherit}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px;align-items:stretch}
+.photo{border-radius:18px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow);aspect-ratio:3/4;max-width:100%;max-height:520px}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.info{display:flex;flex-direction:column;gap:18px;min-width:0}
+.info h1{font-size:clamp(32px,5vw,52px);font-weight:800;line-height:1.02}
+.info p{margin:0;color:var(--muted);max-width:60ch}
+.price{display:flex;flex-wrap:wrap;gap:10px}
+.tag{display:flex;flex-direction:column;gap:2px;padding:12px 16px;border-radius:12px;background:var(--surface);border:1px solid var(--line);min-width:0}
+.tag b{font-family:var(--f-mono);font-size:20px;font-variant-numeric:tabular-nums}
+.tag span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.tag.hot{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.tag.hot span{color:var(--accent-ink);opacity:.85}
+.bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden;display:flex}
+.bar i{display:block;height:100%}
+.counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.count{padding:10px 12px;border-radius:12px;background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column;gap:4px;min-width:0}
+.count b{font-family:var(--f-mono);font-size:22px;font-variant-numeric:tabular-nums}
+.count small{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12px}
+.dot{width:10px;height:10px;border-radius:3px;flex:none;border:1px solid var(--line);display:inline-block}
+.d-free{background:var(--free)}.d-sel{background:var(--sel)}.d-pend{background:var(--pend)}.d-paid{background:var(--paid)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;padding:10px 12px;border-radius:12px;border:1px dashed var(--line);font-size:13px;color:var(--muted);min-width:0}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:11px;font-weight:700;margin-right:6px}
+.steps strong{color:var(--ink)}
+.notice{padding:12px 16px;border-radius:12px;background:var(--surface);border:1px solid var(--line);font-size:14px}
+.payinfo{white-space:pre-wrap;overflow-wrap:anywhere}
+.admin{background:var(--surface);border:2px solid var(--blue);border-radius:16px;padding:16px;display:grid;gap:14px}
+.admin h2{font-size:20px;display:flex;align-items:center;gap:8px}
+.key{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--blue);color:#fff}
+.cfg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;gap:10px;align-items:end}
+.plist{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.pitem{display:flex;align-items:center;gap:10px;padding:10px;border-radius:12px;background:var(--bg);border:1px solid var(--line);text-align:left;color:var(--ink);min-width:0}
+.pitem .n{font-family:var(--f-mono);font-weight:700;border-radius:8px;padding:4px 8px}
+.pitem span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.boardhead{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between}
+.boardhead h2{font-size:28px;font-weight:800}
+.boardhead p{margin:0;color:var(--muted);font-size:13px}
+.board{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:5px;background:var(--surface);padding:12px;border-radius:16px;box-shadow:var(--shadow)}
+.cell{aspect-ratio:1;max-width:100%;border:1px solid var(--line);border-radius:8px;background:var(--free);color:var(--free-ink);font-family:var(--f-mono);font-weight:500;font-size:12px;display:grid;place-items:center;padding:0;font-variant-numeric:tabular-nums;transition:transform .12s}
+.cell:hover{transform:translateY(-1px);border-color:var(--ink)}
+.cell.sel{background:var(--sel);color:var(--sel-ink);border-color:transparent}
+.cell.pend{background:var(--pend);color:var(--pend-ink);border-color:transparent}
+.cell.paid{background:var(--paid);color:var(--paid-ink);border-color:transparent;font-weight:700}
+.cell.pick{background:var(--pick);color:var(--pick-ink);border-color:transparent;font-weight:700}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted)}
+.legend span{display:flex;align-items:center;gap:6px}
+.cart{position:fixed;left:0;right:0;bottom:0;z-index:15;padding-block:12px calc(12px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(0,0,0,.08)}
+.cart-in{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.cart-in b{font-family:var(--f-mono)}
+.cart-nums{color:var(--muted);font-family:var(--f-mono);font-size:13px;overflow-wrap:anywhere;min-width:0;flex:1 1 200px}
+.scrim{position:fixed;inset:0;background:rgba(10,12,24,.55);display:grid;place-items:center;padding:16px;z-index:20}
+.sheet{width:min(480px,100%);max-height:calc(100% - 32px);overflow:auto;background:var(--surface);border-radius:20px;padding:22px;display:grid;gap:16px;box-shadow:var(--shadow)}
+.sheet header{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.ticket{font-family:var(--f-mono);font-size:40px;font-weight:700;line-height:1.05;overflow-wrap:anywhere}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:99px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;width:max-content}
+.p-free{background:var(--free);color:var(--free-ink);border:1px solid var(--line)}
+.p-sel{background:var(--sel);color:var(--sel-ink)}
+.p-pend{background:var(--pend);color:var(--pend-ink)}
+.p-paid{background:var(--paid);color:var(--paid-ink)}
+.x{border:none;background:var(--bg);color:var(--ink);width:36px;height:36px;border-radius:50%;font-size:18px;flex:none}
+.sheet p{margin:0;color:var(--muted)}
+.field{display:grid;gap:6px;min-width:0}
+.field label{font-size:13px;font-weight:600}
+.field input,.field textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.seg button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:8px 4px;font-size:12px;font-weight:600}
+.seg button[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.drop{border:2px dashed var(--line);border-radius:12px;padding:14px;text-align:center;color:var(--muted);font-size:14px;display:grid;gap:8px;place-items:center;cursor:pointer}
+.drop img{max-height:220px;border-radius:8px}
+.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn{border:none;border-radius:12px;padding:12px 16px;font-weight:600;background:var(--accent);color:var(--accent-ink);flex:1 1 auto;text-align:center;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.blue{background:var(--blue);color:#fff}
+.btn:disabled,.btn[aria-disabled="true"]{opacity:.5;cursor:not-allowed;pointer-events:none}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}
+.kv dt{color:var(--muted)}.kv dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.receipt{border-radius:12px;max-width:100%;border:1px solid var(--line)}
+.err{color:var(--accent);font-size:13px;font-weight:600}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;z-index:30;max-width:calc(100% - 32px)}
+.small{font-size:12px;color:var(--muted)}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr}
+  .photo{aspect-ratio:4/3;max-height:none}
+  .board{grid-template-columns:repeat(10,minmax(0,1fr));padding:8px;gap:4px}
+  .counts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:1fr}
+  .cfg{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ---------- versión con servidor ---------- */
+.topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.brand{font-family:var(--f-display);font-weight:800;font-size:18px}
+.who{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;color:var(--muted)}
+.who .btn{flex:0 0 auto;padding:8px 14px}
+.cell.mine{box-shadow:inset 0 0 0 2px var(--ink)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--bg);padding:4px;border-radius:12px}
+.tabs button{border:none;background:transparent;color:var(--muted);padding:8px;border-radius:9px;font-weight:600}
+.tabs button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.mylist{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.mine-card{display:flex;align-items:center;gap:10px;padding:10px;border-radius:12px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-align:left;min-width:0}
+.mine-card .n{font-family:var(--f-mono);font-weight:700;border-radius:8px;padding:4px 8px}
+.mine-card small{display:block;color:var(--muted)}
+.section-title{font-family:var(--f-display);font-size:22px;font-weight:800}
+
+.topbar{align-items:stretch}
+.wrap{padding-bottom:40px}
+.scrim{place-items:start center;overflow:auto;align-content:start}
+.sheet{max-height:none}
+</style>
+</head>
+<body>
+<div class="wrap" style="padding-block:12px 40px">
+  <div class="topbar">
+    <div class="counts" style="flex:1 1 420px">
+      <div class="count"><b id="c-free">400</b><small><i class="dot d-free"></i>Disponibles</small></div>
+      <div class="count"><b id="c-sel">0</b><small><i class="dot d-sel"></i>Seleccionadas</small></div>
+      <div class="count"><b id="c-pend">0</b><small><i class="dot d-pend"></i>Por verificar</small></div>
+      <div class="count"><b id="c-paid">0</b><small><i class="dot d-paid"></i>Pagadas</small></div>
+    </div>
+    <div class="who" id="who"></div>
+  </div>
+  <div class="bar" aria-hidden="true"><i id="b-paid" style="background:var(--paid)"></i><i id="b-pend" style="background:var(--pend)"></i><i id="b-sel" style="background:var(--sel)"></i></div>
+  <div class="notice"><strong>Cómo pagar</strong> · <span id="price"></span> por boleta<div id="payinfo" class="payinfo"></div></div>
+
+  <section id="myBox" style="display:grid;gap:10px" hidden>
+    <div class="section-title">Mis boletas</div>
+    <div id="mylist" class="mylist"></div>
+  </section>
+
+  <section id="adminBox" class="admin" hidden>
+    <h2><span class="key" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg></span>Panel del organizador</h2>
+    <div style="display:grid;gap:8px"><strong>Pendientes de verificación</strong><div id="plist" class="plist"></div></div>
+    <div style="display:grid;gap:8px"><strong>Seleccionadas sin comprobante</strong><div id="slist" class="plist"></div></div>
+  </section>
+
+  <section style="display:grid;gap:12px">
+    <div class="boardhead"><h2>Tablero de boletas</h2><span id="loading" class="small">Cargando…</span></div>
+    <div id="board" class="board" aria-label="Tablero de boletas"></div>
+    <div class="legend">
+      <span><i class="dot d-free"></i>Disponible</span>
+      <span><i class="dot d-sel"></i>Seleccionada</span>
+      <span><i class="dot d-pend"></i>Pendiente de verificación</span>
+      <span><i class="dot d-paid"></i>Pagada</span>
+      <span><i class="dot" style="box-shadow:inset 0 0 0 2px var(--ink)"></i>Tuya</span>
+    </div>
+  </section>
+</div>
+<div id="scrim" class="scrim" hidden><div id="sheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"></div></div>
+<div id="toast" class="toast" hidden></div>
+<script>
+(function () {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const pad = n => String(n).padStart(3, '0');
+  const fmt = n => '$' + Number(n).toLocaleString('es-CO');
+  const LABEL = { free: 'Disponible', seleccionada: 'Seleccionada', pendiente: 'Pendiente de verificación', pagada: 'Pagada' };
+  const CELL = { seleccionada: 'sel', pendiente: 'pend', pagada: 'paid' };
+  const PILL = { free: 'p-free', seleccionada: 'p-sel', pendiente: 'p-pend', pagada: 'p-paid' };
+
+  let config = { total: 400, precio: 20000, pago: '', seleccionHoras: 24 };
+  let boletas = {}, adminRows = null, usuario = null;
+  let openNum = null, lastSig = '', pendingAfterLogin = null;
+  const cells = [];
+  const sigOf = n => JSON.stringify([boletas[n] || null, adminRows && adminRows[n] || null, usuario ? usuario.nombre : '']);
+
+  // ---------- mensajes con la página de Wix ----------
+  let reqId = 0; const waiting = {};
+  function send(msg) { window.parent.postMessage(msg, '*'); }
+  function call(type, data) {
+    const id = ++reqId;
+    return new Promise((res, rej) => {
+      waiting[id] = { res, rej };
+      send(Object.assign({ type, id }, data));
+      setTimeout(() => { if (waiting[id]) { delete waiting[id]; rej(new Error('El sitio tardó demasiado en responder.')); } }, 60000);
+    });
+  }
+  window.addEventListener('message', e => {
+    const m = e.data;
+    if (!m || typeof m !== 'object') return;
+    if (m.type === 'estado') {
+      config = m.config || config; usuario = m.usuario || null;
+      boletas = {}; (m.boletas || []).forEach(b => boletas[b.n] = b);
+      adminRows = null;
+      if (Array.isArray(m.admin)) { adminRows = {}; m.admin.forEach(r => adminRows[r.n] = r); }
+      if (cells.length !== config.total) buildBoard();
+      $('loading').textContent = '';
+      render();
+      if (pendingAfterLogin !== null && usuario && !adminRows) { const n = pendingAfterLogin; pendingAfterLogin = null; openSheet(n); }
+    } else if (m.type === 'resultado' && waiting[m.id]) {
+      const w = waiting[m.id]; delete waiting[m.id];
+      m.ok ? w.res(m.data) : w.rej(new Error(m.msg || 'Algo salió mal.'));
+    } else if (m.type === 'error') {
+      $('loading').textContent = m.msg;
+    }
+  });
+
+  // ---------- helpers ----------
+  function el(tag, attrs, ...kids) {
+    const e = document.createElement(tag);
+    for (const k in (attrs || {})) {
+      const v = attrs[k]; if (v == null || v === false) continue;
+      if (k === 'class') e.className = v;
+      else if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+      else e.setAttribute(k, v === true ? '' : v);
+    }
+    kids.flat().forEach(k => k != null && e.append(k.nodeType ? k : String(k)));
+    return e;
+  }
+  function toast(msg) { const t = $('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, 3500); }
+  const stateOf = n => boletas[n] ? boletas[n].estado : 'free';
+  const fecha = t => t ? new Date(t).toLocaleString('es-CO', { dateStyle: 'medium', timeStyle: 'short' }) : '';
+
+  // ---------- tablero ----------
+  function buildBoard() {
+    const board = $('board'); board.textContent = ''; cells.length = 0;
+    for (let i = 0; i < config.total; i++) {
+      const b = el('button', { class: 'cell', type: 'button', onclick: () => openSheet(i) }, pad(i));
+      board.append(b); cells.push(b);
+    }
+  }
+  function render() {
+    const c = { free: 0, seleccionada: 0, pendiente: 0, pagada: 0 };
+    cells.forEach((cell, i) => {
+      const s = stateOf(i); c[s]++;
+      const mine = boletas[i] && boletas[i].mia;
+      cell.className = 'cell' + (s === 'free' ? '' : ' ' + CELL[s]) + (mine ? ' mine' : '');
+      cell.setAttribute('aria-label', 'Boleta ' + pad(i) + ': ' + LABEL[s] + (mine ? ', tuya' : ''));
+    });
+    const T = config.total;
+    $('c-free').textContent = c.free; $('c-sel').textContent = c.seleccionada;
+    $('c-pend').textContent = c.pendiente; $('c-paid').textContent = c.pagada;
+    $('b-paid').style.width = (c.pagada / T * 100) + '%';
+    $('b-pend').style.width = (c.pendiente / T * 100) + '%';
+    $('b-sel').style.width = (c.seleccionada / T * 100) + '%';
+    $('price').textContent = fmt(config.precio);
+    $('payinfo').textContent = config.pago || '';
+    // usuario
+    const w = $('who'); w.textContent = '';
+    if (usuario) w.append(el('span', null, 'Hola, ' + String(usuario.nombre).split(' ')[0] + (adminRows ? ' (organizador)' : '')),
+      el('button', { class: 'btn ghost', type: 'button', onclick: () => send({ type: 'logout' }) }, 'Cerrar sesión'));
+    else w.append(el('button', { class: 'btn ghost', type: 'button', onclick: () => send({ type: 'login', modo: 'login' }) }, 'Iniciar sesión'),
+      el('button', { class: 'btn', type: 'button', onclick: () => send({ type: 'login', modo: 'registro' }) }, 'Registrarme'));
+    // mis boletas
+    const mine = Object.keys(boletas).filter(n => boletas[n].mia).map(Number).sort((a, b) => a - b);
+    $('myBox').hidden = !usuario || !!adminRows || !mine.length;
+    const list = $('mylist'); list.textContent = '';
+    mine.forEach(n => {
+      const b = boletas[n];
+      const hint = b.estado === 'seleccionada' ? (b.motivo ? 'Rechazado: sube otro comprobante' : 'Falta subir el comprobante')
+        : b.estado === 'pendiente' ? 'En verificación' : 'Pago verificado';
+      list.append(el('button', { class: 'mine-card', type: 'button', onclick: () => openSheet(n) },
+        el('b', { class: 'n ' + PILL[b.estado] }, pad(n)), el('span', null, LABEL[b.estado], el('small', null, hint))));
+    });
+    // organizador
+    $('adminBox').hidden = !adminRows;
+    if (adminRows) {
+      const fill = (id, st, empty) => {
+        const box = $(id); box.textContent = '';
+        const ns = Object.keys(adminRows).filter(n => adminRows[n].estado === st).map(Number).sort((a, b) => a - b);
+        if (!ns.length) box.append(el('p', { class: 'small', style: 'margin:0' }, empty));
+        ns.forEach(n => box.append(el('button', { class: 'pitem', type: 'button', onclick: () => openSheet(n) },
+          el('b', { class: 'n ' + PILL[st] }, pad(n)), el('span', null, adminRows[n].nombrePagador || adminRows[n].nombreMiembro))));
+      };
+      fill('plist', 'pendiente', 'No hay pagos por verificar.');
+      fill('slist', 'seleccionada', 'No hay boletas apartadas sin comprobante.');
+    }
+    if (openNum !== null && sigOf(openNum) !== lastSig) drawSheet();
+  }
+
+  // ---------- ventana de boleta ----------
+  // La ventana aparece a la altura donde la persona tocó (el elemento HTML de Wix puede ser muy alto)
+  let lastY = 120;
+  document.addEventListener('pointerdown', e => { lastY = e.clientY; }, true);
+  function openSheet(n) {
+    openNum = n; $('scrim').hidden = false; drawSheet();
+    const sh = $('sheet');
+    sh.style.marginTop = Math.max(8, Math.min(lastY - 140, window.innerHeight - sh.offsetHeight - 16)) + 'px';
+    try { sh.scrollIntoView({ block: 'nearest' }); } catch (e) {}
+  }
+  function closeSheet() { openNum = null; $('scrim').hidden = true; }
+  $('scrim').addEventListener('click', e => { if (e.target === $('scrim')) closeSheet(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && openNum !== null) closeSheet(); });
+
+  function drawSheet() {
+    const n = openNum, s = stateOf(n), b = boletas[n] || {};
+    lastSig = sigOf(n);
+    const sh = $('sheet'); sh.textContent = '';
+    sh.append(el('header', null,
+      el('div', { style: 'display:grid;gap:8px' }, el('div', { class: 'ticket', id: 'sheetTitle' }, pad(n)), el('span', { class: 'pill ' + PILL[s] }, LABEL[s])),
+      el('button', { class: 'x', type: 'button', 'aria-label': 'Cerrar', onclick: closeSheet }, '×')));
+    if (adminRows) return drawAdmin(sh, n, s);
+
+    if (s === 'free') {
+      sh.append(el('p', null, 'Esta boleta está libre. Al seleccionarla queda apartada a tu nombre mientras pagas ' + fmt(config.precio) + ' y subes el comprobante.'));
+      const btn = el('button', { class: 'btn', type: 'button' }, usuario ? 'Seleccionar boleta ' + pad(n) : 'Regístrate o inicia sesión para seleccionarla');
+      btn.addEventListener('click', async () => {
+        if (!usuario) { pendingAfterLogin = n; closeSheet(); send({ type: 'login', modo: 'registro' }); return; }
+        btn.disabled = true; btn.textContent = 'Apartando…';
+        try { await call('seleccionar', { n }); toast('Boleta ' + pad(n) + ' apartada. Ahora paga y sube tu comprobante.'); }
+        catch (e) { toast(e.message); btn.disabled = false; btn.textContent = 'Seleccionar boleta ' + pad(n); }
+      });
+      sh.append(el('div', { class: 'actions' }, btn));
+      return;
+    }
+    if (b.nombre) sh.append(el('dl', { class: 'kv' }, el('dt', null, 'A nombre de'), el('dd', null, b.nombre)));
+    if (!b.mia) {
+      sh.append(el('p', null, s === 'seleccionada' ? 'Otra persona apartó esta boleta y está pendiente de pagar. Escoge otro número.'
+        : s === 'pendiente' ? 'Esta boleta tiene un comprobante en revisión.' : 'Pago verificado. Esta boleta participa en la rifa.'));
+      return;
+    }
+    if (s === 'seleccionada') {
+      if (b.motivo) sh.append(el('p', { class: 'err' }, 'El organizador rechazó el comprobante anterior: ' + b.motivo + '. Sube uno nuevo.'));
+      if (b.vence) sh.append(el('p', { class: 'small' }, 'Si no subes el comprobante antes del ' + fecha(b.vence) + ', la boleta se libera.'));
+      if (config.pago) sh.append(el('div', { style: 'display:grid;gap:4px' }, el('strong', { style: 'font-size:13px' }, 'Datos de pago'), el('p', { class: 'payinfo' }, config.pago)));
+      sh.append(payForm(n));
+    } else if (s === 'pendiente') sh.append(el('p', null, 'Recibimos tu comprobante. El organizador lo revisará y la boleta pasará a Pagada.'));
+    else sh.append(el('p', null, 'Pago verificado. ¡Mucha suerte!'));
+  }
+
+  function payForm(n) {
+    const f = el('form', { style: 'display:grid;gap:14px' });
+    const name = el('input', { type: 'text', id: 'payName', autocomplete: 'name', placeholder: 'Nombre completo de quien paga' });
+    name.value = usuario ? usuario.nombre : '';
+    const file = el('input', { type: 'file', id: 'payFile', accept: 'image/*' });
+    const inner = el('div', { style: 'display:grid;gap:6px;place-items:center' });
+    let img = null;
+    const paint = () => {
+      inner.textContent = '';
+      if (img) inner.append(el('img', { src: img, alt: 'Vista previa del comprobante' }), el('span', null, 'Toca para cambiar la imagen'));
+      else inner.append(el('strong', { style: 'color:var(--ink)' }, 'Subir comprobante'), el('span', null, 'Foto o captura de pantalla del pago (JPG o PNG)'));
+    };
+    paint();
+    const err = el('p', { class: 'err' });
+    file.addEventListener('change', async () => {
+      const fl = file.files && file.files[0]; if (!fl) return;
+      if (!fl.type.startsWith('image/')) { err.textContent = 'Sube una imagen (foto o captura). Los PDF no se aceptan.'; return; }
+      err.textContent = 'Procesando imagen…';
+      try { img = await compress(fl); err.textContent = ''; paint(); } catch (e) { err.textContent = 'No se pudo leer la imagen. Intenta con otra.'; }
+    });
+    const submit = el('button', { class: 'btn', type: 'submit' }, 'Enviar comprobante');
+    const release = el('button', { class: 'btn ghost', type: 'button' }, 'Soltar boleta');
+    release.addEventListener('click', async () => {
+      try { await call('soltar', { n }); toast('Soltaste la boleta ' + pad(n) + '.'); closeSheet(); } catch (e) { toast(e.message); }
+    });
+    f.append(
+      el('div', { class: 'field' }, el('label', { for: 'payName' }, 'Nombre de quien paga'), name),
+      el('label', { class: 'drop', for: 'payFile' }, inner, file), err,
+      el('div', { class: 'actions' }, submit, release));
+    f.addEventListener('submit', async e => {
+      e.preventDefault();
+      if (name.value.trim().length < 3) { err.textContent = 'Escribe el nombre de la persona que paga.'; return; }
+      if (!img) { err.textContent = 'Falta la imagen del comprobante.'; return; }
+      submit.disabled = true; submit.textContent = 'Enviando…';
+      try { await call('comprobante', { n, nombre: name.value.trim(), imagen: img }); toast('Comprobante enviado. Queda pendiente de verificación.'); }
+      catch (e2) { err.textContent = e2.message; submit.disabled = false; submit.textContent = 'Enviar comprobante'; }
+    });
+    return f;
+  }
+
+  // Reduce la foto para que pese menos de ~600 KB
+  function compress(file) {
+    return new Promise((res, rej) => {
+      const url = URL.createObjectURL(file); const im = new Image();
+      im.onload = () => {
+        let max = 1400, q = 0.75, out = '';
+        for (let i = 0; i < 6; i++) {
+          const k = Math.min(1, max / Math.max(im.width, im.height));
+          const c = document.createElement('canvas'); c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
+          const ctx = c.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height); ctx.drawImage(im, 0, 0, c.width, c.height);
+          out = c.toDataURL('image/jpeg', q);
+          if (out.length < 800000) break; max *= 0.8; q = Math.max(0.5, q - 0.07);
+        }
+        URL.revokeObjectURL(url); res(out);
+      };
+      im.onerror = () => { URL.revokeObjectURL(url); rej(new Error('bad')); };
+      im.src = url;
+    });
+  }
+
+  // ---------- organizador ----------
+  function drawAdmin(sh, n, s) {
+    const r = adminRows[n];
+    if (!r) { sh.append(el('p', null, 'Boleta libre. Los participantes la apartan desde su cuenta.')); return; }
+    const kv = el('dl', { class: 'kv' }, el('dt', null, 'Miembro'), el('dd', null, r.nombreMiembro));
+    if (r.telefono) kv.append(el('dt', null, 'Teléfono'), el('dd', null, r.telefono));
+    if (r.email) kv.append(el('dt', null, 'Correo'), el('dd', null, r.email));
+    if (r.nombrePagador) kv.append(el('dt', null, 'Pagó'), el('dd', null, r.nombrePagador));
+    kv.append(el('dt', null, 'Apartada'), el('dd', null, fecha(r.seleccionadaEn)));
+    if (r.enviadaEn) kv.append(el('dt', null, 'Comprobante'), el('dd', null, fecha(r.enviadaEn)));
+    if (r.verificadaEn) kv.append(el('dt', null, 'Verificada'), el('dd', null, fecha(r.verificadaEn)));
+    if (r.motivo) kv.append(el('dt', null, 'Rechazo'), el('dd', null, r.motivo));
+    sh.append(kv);
+    if (r.tieneComprobante) {
+      const box = el('div', null, el('p', { class: 'small' }, 'Cargando comprobante…'));
+      sh.append(box);
+      call('verComprobante', { n }).then(url => {
+        box.textContent = '';
+        if (typeof url === 'string' && url.startsWith('https://')) {
+          box.append(el('a', { href: url, target: '_blank', rel: 'noopener' }, el('img', { class: 'receipt', src: url, alt: 'Comprobante de la boleta ' + pad(n) })));
+        } else box.append(el('p', { class: 'small' }, 'No se encontró la imagen.'));
+      }).catch(e => { box.textContent = e.message; });
+    }
+    const act = async (type, extra, msg) => { try { await call(type, Object.assign({ n }, extra)); toast(msg); } catch (e) { toast(e.message); } };
+    if (s === 'pendiente') {
+      const reason = el('input', { type: 'text', id: 'rej', placeholder: 'Motivo si rechazas (ej. monto incorrecto)' });
+      sh.append(el('div', { class: 'actions' },
+        el('button', { class: 'btn', type: 'button', style: 'background:var(--paid);color:var(--paid-ink)', onclick: () => act('verificar', null, 'Boleta ' + pad(n) + ' marcada como pagada.') }, 'Verificar pago'),
+        el('button', { class: 'btn ghost', type: 'button', onclick: () => act('rechazar', { motivo: reason.value }, 'Comprobante rechazado.') }, 'Rechazar comprobante')),
+        el('div', { class: 'field' }, reason));
+    } else if (s === 'pagada') {
+      sh.append(el('div', { class: 'actions' }, el('button', { class: 'btn ghost', type: 'button', onclick: () => act('pendiente', null, 'La boleta volvió a pendiente.') }, 'Volver a pendiente')));
+    }
+    const conf = el('div', { style: 'display:grid;gap:8px' });
+    conf.append(el('button', { class: 'btn ghost', type: 'button', onclick: () => {
+      conf.textContent = '';
+      conf.append(el('p', null, '¿Liberar la boleta ' + pad(n) + '? Se borran el apartado y el comprobante.'),
+        el('div', { class: 'actions' },
+          el('button', { class: 'btn', type: 'button', onclick: async () => { await act('liberar', null, 'Boleta ' + pad(n) + ' liberada.'); closeSheet(); } }, 'Sí, liberar'),
+          el('button', { class: 'btn ghost', type: 'button', onclick: () => drawSheet() }, 'Cancelar')));
+    } }, 'Liberar boleta'));
+    sh.append(conf);
+  }
+
+  // ---------- inicio ----------
+  buildBoard(); render();
+  send({ type: 'listo' });
+})();
+</script>
+</body>
+</html>
