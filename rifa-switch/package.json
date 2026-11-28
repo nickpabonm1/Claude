@@ -1,0 +1,16 @@
+{
+  "name": "rifa-switch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rifa de una Switch OLED: 400 boletas, registro de participantes, comprobantes y verificación del organizador. Base de datos SQLite.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
